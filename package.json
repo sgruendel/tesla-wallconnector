@@ -24,14 +24,14 @@
     },
     "homepage": "https://github.com/sgruendel/tesla-wallconnector#readme",
     "dependencies": {
-        "mongoose": "^9.13.4",
+        "mongoose": "^9.13.6",
         "node-fetch": "^3.3.2",
         "winston": "^3.19.0"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@types/node": "^26.6.11",
-        "eslint": "^10.16.0",
+        "@types/node": "^26.6.12",
+        "eslint": "^10.17.0",
         "globals": "^17.15.0"
     }
 }
