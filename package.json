@@ -24,7 +24,7 @@
     },
     "homepage": "https://github.com/sgruendel/tesla-wallconnector#readme",
     "dependencies": {
-        "mongoose": "^9.13.6",
+        "mongoose": "^9.14.2",
         "node-fetch": "^3.3.2",
         "winston": "^3.19.0"
     },
